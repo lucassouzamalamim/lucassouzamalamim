@@ -27,7 +27,6 @@ Desenvolvedor front-end especializado em **Angular** e **React**, com experiênc
 
 ### Projetos em destaque
 
-> Substitua / complete conforme for publicando os projetos.
 
 | Projeto | Descrição | Stack | Links |
 |---------|-----------|-------|-------|
