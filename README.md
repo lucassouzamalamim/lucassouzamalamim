@@ -43,7 +43,3 @@ Desenvolvedor front-end especializado em **Angular** e **React**, com experiênc
 - E-mail: **lucassouzasantos@hotmail.com.br**
 
 ---
-
-<!-- Card de estatísticas (opcional — remova as 2 linhas abaixo se preferir um perfil mais minimalista) -->
-![Estatísticas](https://github-readme-stats.vercel.app/api?username=lucassouzamalamim&show_icons=true&hide_border=true&count_private=true)
-![Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=lucassouzamalamim&layout=compact&hide_border=true)
